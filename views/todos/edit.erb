@@ -1,0 +1,15 @@
+<h1>Ändra todo</h1>
+
+<form action="/todos/<%= @todo['id']%>/update" method="post">
+<label>Todos 
+ <input type="text" name="name" value="<%= @todo['name']%>">
+</label><label>Beskrivning 
+ <input type="text" name="description" value="<%= @todo['description']%>">
+</label>
+<label>Klar
+ <input type="checkbox" name="completed" <% if @todo['completed'] == 1 %>checked<% end %>>
+</label>
+<input type="submit" value="Uppdatera">
+</form>
+
+<a href="/todos">Tillbaka</a>
